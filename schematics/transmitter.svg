@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" font-family="Segoe UI, Arial, sans-serif">
+  <style>
+    .w { fill: none; stroke: #000000; stroke-width: 2; }
+    .wd { fill: none; stroke: #000000; stroke-width: 2; stroke-dasharray: 4 4; }
+    .dot { fill: #000000; }
+    .body { fill: #ffffff; stroke: #000000; stroke-width: 1.5; }
+    .comp { fill: none; stroke: #000000; stroke-width: 1.6; }
+    .compf { fill: #fff; stroke: #000000; stroke-width: 1.6; }
+    text { font-family: "Segoe UI", Arial, sans-serif; fill: #000000; }
+    .t { font-size: 12px; }
+    .s { font-size: 11px; }
+    .title { font-size: 16px; font-weight: bold; }
+    .lbl { fill: #000000; font-weight: bold; }
+  </style>
+
+  <rect x="0" y="0" width="1000" height="560" fill="#ffffff"/>
+
+  <text x="500" y="28" class="title" text-anchor="middle">Передатчик</text>
+
+  <!-- ===== Шины ===== -->
+  <line x1="130" y1="80" x2="710" y2="80" class="w"/>
+  <text x="116" y="84" class="s lbl" text-anchor="end">+5В</text>
+  <line x1="130" y1="480" x2="790" y2="480" class="w"/>
+  <text x="116" y="484" class="s lbl" text-anchor="end">GND</text>
+
+  <!-- земля -->
+  <line x1="790" y1="480" x2="790" y2="492" class="comp"/>
+  <line x1="778" y1="492" x2="802" y2="492" class="comp"/>
+  <line x1="782" y1="498" x2="798" y2="498" class="comp"/>
+  <line x1="786" y1="504" x2="794" y2="504" class="comp"/>
+
+  <!-- ===== XS1 ===== -->
+  <rect x="60" y="150" width="140" height="110" class="body"/>
+  <text x="130" y="192" class="t" text-anchor="middle">XS1</text>
+  <text x="130" y="209" class="s" text-anchor="middle">USB 5В</text>
+  <line x1="130" y1="150" x2="130" y2="80" class="w"/>
+  <line x1="130" y1="260" x2="130" y2="480" class="w"/>
+
+  <!-- ===== A1 Wemos ===== -->
+  <rect x="320" y="210" width="140" height="200" class="body"/>
+  <text x="390" y="282" class="t" text-anchor="middle">A1</text>
+  <text x="390" y="299" class="s" text-anchor="middle">Wemos</text>
+  <text x="390" y="316" class="s" text-anchor="middle">D1 Mini</text>
+  <line x1="390" y1="210" x2="390" y2="80" class="w"/>
+  <line x1="390" y1="410" x2="390" y2="480" class="w"/>
+
+  <!-- ===== A2 FS1000A ===== -->
+  <rect x="640" y="220" width="140" height="120" class="body"/>
+  <text x="710" y="268" class="t" text-anchor="middle">A2</text>
+  <text x="710" y="285" class="s" text-anchor="middle">FS1000A</text>
+  <text x="710" y="302" class="s" text-anchor="middle">433 МГц</text>
+  <line x1="710" y1="220" x2="710" y2="80" class="w"/>
+  <line x1="710" y1="340" x2="710" y2="480" class="w"/>
+
+  <!-- ===== сигнал DATA: D1 -> DATA, с ответвлением R2 ===== -->
+  <line x1="460" y1="290" x2="640" y2="290" class="w"/>
+  <text x="466" y="284" class="s">D1</text>
+  <text x="634" y="284" class="s" text-anchor="end">DATA</text>
+
+  <!-- R2 -->
+  <line x1="550" y1="290" x2="550" y2="350" class="w"/>
+  <rect x="538" y="350" width="24" height="48" class="compf"/>
+  <line x1="550" y1="398" x2="550" y2="480" class="w"/>
+  <text x="572" y="376" class="s">R2 10 к</text>
+
+  <!-- ===== цепочка 3V3 / RST: R1, кнопка, C1 ===== -->
+  <line x1="320" y1="270" x2="285" y2="270" class="w"/>
+  <line x1="285" y1="270" x2="285" y2="283" class="w"/>
+  <rect x="273" y="283" width="24" height="24" class="compf"/>
+  <line x1="285" y1="307" x2="285" y2="320" class="w"/>
+  <text x="267" y="292" class="s" text-anchor="end">R1 10 к</text>
+
+  <line x1="320" y1="320" x2="285" y2="320" class="w"/>
+  <text x="316" y="264" class="s" text-anchor="end">3V3</text>
+  <text x="316" y="314" class="s" text-anchor="end">RST</text>
+
+  <!-- C1 (параллельно кнопке) -->
+  <line x1="285" y1="320" x2="245" y2="320" class="w"/>
+  <line x1="245" y1="320" x2="245" y2="368" class="w"/>
+  <line x1="233" y1="368" x2="257" y2="368" class="comp"/>
+  <line x1="233" y1="380" x2="257" y2="380" class="comp"/>
+  <line x1="245" y1="380" x2="245" y2="480" class="w"/>
+  <text x="229" y="376" class="s" text-anchor="end">C1 1 мк</text>
+
+  <!-- SB1 -->
+  <line x1="285" y1="320" x2="285" y2="340" class="w"/>
+  <circle cx="285" cy="342" r="2.6" class="comp"/>
+  <line x1="285" y1="342" x2="299" y2="376" class="comp"/>
+  <circle cx="285" cy="386" r="2.6" class="comp"/>
+  <line x1="285" y1="386" x2="285" y2="480" class="w"/>
+  <line x1="313" y1="332" x2="313" y2="380" class="wd"/>
+  <line x1="303" y1="328" x2="323" y2="328" class="comp"/>
+  <text x="304" y="444" class="s">SB1</text>
+
+  <!-- ===== антенна ===== -->
+  <line x1="780" y1="290" x2="850" y2="290" class="w"/>
+  <line x1="850" y1="290" x2="850" y2="252" class="w"/>
+  <line x1="836" y1="260" x2="864" y2="260" class="comp"/>
+  <line x1="842" y1="266" x2="858" y2="266" class="comp"/>
+  <text x="850" y="244" class="s" text-anchor="middle">WA1</text>
+  <text x="850" y="312" class="s" text-anchor="middle">антенна</text>
+
+  <!-- ===== точки соединения ===== -->
+  <circle cx="390" cy="80"  r="4.5" class="dot"/>
+  <circle cx="390" cy="480" r="4.5" class="dot"/>
+  <circle cx="710" cy="480" r="4.5" class="dot"/>
+  <circle cx="550" cy="480" r="4.5" class="dot"/>
+  <circle cx="245" cy="480" r="4.5" class="dot"/>
+  <circle cx="285" cy="480" r="4.5" class="dot"/>
+  <circle cx="550" cy="290" r="4.5" class="dot"/>
+  <circle cx="285" cy="320" r="4.5" class="dot"/>
+</svg>
