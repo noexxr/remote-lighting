@@ -1,0 +1,7 @@
+directories:
+  data: 'C:\Users\fedor\AppData\Local\remote-lighting\data'
+  downloads: 'C:\Users\fedor\AppData\Local\remote-lighting\staging'
+  user: 'C:\Users\fedor\AppData\Local\remote-lighting\user'
+board_manager:
+  additional_urls:
+    - 'https://arduino.esp8266.com/stable/package_esp8266com_index.json'

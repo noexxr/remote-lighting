@@ -3,14 +3,14 @@
 #include <stdint.h>
 #include "pair_config.h"
 
-#ifndef PAIR_KEY
-#error "PAIR_KEY is not defined in pair_config.h"
+#ifndef pair_key
+#error "pair_key is not defined in pair_config.h"
 #endif
 
 static const uint8_t pair_rounds = 22;
 static const uint16_t pair_counter_mask = 0x0FFF;
 static const uint16_t pair_counter_limit = 0x0800;
-static const uint64_t pair_test_key = PAIR_KEY ^ 0x9E3779B97F4A7C15ULL;
+static const uint64_t pair_test_key = pair_key ^ 0x9E3779B97F4A7C15ULL;
 
 struct pair_keys {
   uint16_t round[22];
@@ -53,7 +53,7 @@ inline void pair_keys_init(pair_keys &keys, uint64_t key_value) {
 }
 
 inline void pair_keys_init(pair_keys &keys) {
-  pair_keys_init(keys, PAIR_KEY);
+  pair_keys_init(keys, pair_key);
 }
 
 inline uint32_t pair_encrypt_block(const pair_keys &keys, uint32_t block) {
